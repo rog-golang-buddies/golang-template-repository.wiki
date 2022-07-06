@@ -29,6 +29,8 @@ For a base version of `0.1.0`, the following will apply:
 | All others                | No version increment      |                                                                |
 ```
 
+See the full example [here](https://rog-golang-buddies.github.io/golang-template-repository/continuous-integration/semantic-release/#example).
+
 ## Commit message convention
 
 The semantic-release commit message [convention](https://rog-golang-buddies.github.io/golang-template-repository/continuous-integration/semantic-release/#how) has 3 parts to it:
