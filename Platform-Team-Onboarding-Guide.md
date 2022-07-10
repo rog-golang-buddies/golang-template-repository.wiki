@@ -60,6 +60,7 @@ goreleaser
 dependabot
 mkdocs
 go-test
+github           # github related things
 ```
 
 Examples:
