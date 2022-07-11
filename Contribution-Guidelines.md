@@ -9,7 +9,7 @@ New Github issues are welcome. However, if you want to shakeout your idea, you c
 
 1. Provide sufficient context for the issue even if it is assigned to you
 2. Use the appropriate labels
-3. Assign to yourself if you plan on working on it. If left unassigned it implies it anyone can pick it up.
+3. Assign to yourself if you plan on working on it. If left unassigned it implies anyone can pick it up.
 
 ### Existing Github issues 
 
