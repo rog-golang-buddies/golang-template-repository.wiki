@@ -13,4 +13,4 @@ New Github issues are welcome. However, if you want to shakeout your idea, you c
 
 ### Existing Github issues 
 
-If an issue is unassigned, anyone can pick it up. If its already assigned but you're interested in contributing, you can do so via commenting on the issue to share your thoughts. You can be a primary reviewer or contribute your PR in collaboration for an optimal outcome. 
+If an issue is unassigned, anyone can pick it up. If it's already assigned but you're interested in contributing, you can do so via commenting on the issue to share your thoughts. You can be a primary reviewer or contribute your PR in collaboration for an optimal outcome. 
